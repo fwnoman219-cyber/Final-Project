@@ -1,0 +1,434 @@
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.csproj.AssemblyReference.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.AssemblyInfoInputs.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.AssemblyInfo.cs
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.csproj.CoreCompileInputs.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.MvcApplicationPartsAssemblyInfo.cs
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.MvcApplicationPartsAssemblyInfo.cache
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\appsettings.Development.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\appsettings.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.staticwebassets.endpoints.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.exe
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.deps.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.runtimeconfig.json
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.pdb
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Azure.Core.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Azure.Identity.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Humanizer.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.ClientModel.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.CodeDom.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Memory.Data.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\scopedcss\bundle\CoreWebAPIProject.styles.css
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.development.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\swae.build.ex.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebA.877BE0ED.Up2Date
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.dll
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\refint\CoreWebAPIProject.dll
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.pdb
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.genruntimeconfig.cache
+D:\.NET Core\CoreWebAPIProject\obj\Debug\net10.0\ref\CoreWebAPIProject.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\.NET Core\CoreWebAPIProject\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\appsettings.Development.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.staticwebassets.endpoints.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\appsettings.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.exe
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.deps.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.runtimeconfig.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\CoreWebAPIProject.pdb
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Azure.Core.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Azure.Identity.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Humanizer.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.ClientModel.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.CodeDom.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Formats.Nrbf.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Memory.Data.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Resources.Extensions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Security.Permissions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\System.Windows.Extensions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.csproj.AssemblyReference.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.AssemblyInfoInputs.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.AssemblyInfo.cs
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.csproj.CoreCompileInputs.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.MvcApplicationPartsAssemblyInfo.cs
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.MvcApplicationPartsAssemblyInfo.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\scopedcss\bundle\CoreWebAPIProject.styles.css
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.development.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\swae.build.ex.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebA.877BE0ED.Up2Date
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\refint\CoreWebAPIProject.dll
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.pdb
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\CoreWebAPIProject.genruntimeconfig.cache
+D:\Noman\CoreWebAPIProject\CoreWebAPIProject\obj\Debug\net10.0\ref\CoreWebAPIProject.dll
